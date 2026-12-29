@@ -20,7 +20,7 @@ Add the crate to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-syzygy-tablebase = { path = "../syzygy-tablebase" }
+syzygy-tablebase = "0.1"
 ```
 
 ```rust
