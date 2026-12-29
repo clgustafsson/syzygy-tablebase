@@ -92,24 +92,6 @@ Probing and `make_move` return an `Error` when:
 - The 3, 4 and 5 piece tables are tested. 6 and 7 piece files use the same format and should load, but are untested.
 - DTM tables (`.rtbm`) are not supported.
 
-## Tests
+## License
 
-```sh
-cargo test --release
-cargo test --release -- --ignored   # deep perft runs, about 2 seconds
-```
-
-Expected values come from two independent sources:
-
-- Published perft node counts for the standard test positions (`src/engine/mod.rs`).
-- [python-chess](https://github.com/niklasf/python-chess), stored in `tests/fixtures/`:
-  - `probes.txt`: WDL and DTZ of 2,076 positions.
-  - `perft.txt`: node counts of 700 positions, including castling cases.
-  - `perft_endgames.txt`: node counts of 1,300 sparse positions, 401 with an en passant capture.
-  - `perft_divide.txt`: per-move node counts of 34 positions.
-
-## License and credits
-
-This crate is licensed under the MIT license, see `LICENSE`.
-
-The indexing and decompression code is a port of Ronald de Man's Syzygy probing code, as distributed in [Fathom](https://github.com/jdart1/Fathom). Its MIT notice is in `THIRD_PARTY_LICENSES.md` and must be kept if you redistribute this crate.
+MIT, see `LICENSE`. The Syzygy indexing and decompression code is a port of Ronald de Man's reference implementation, see `THIRD_PARTY_LICENSES.md`.
