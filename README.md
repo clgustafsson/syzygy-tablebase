@@ -1,5 +1,7 @@
 # syzygy-tablebase
 
+[GitHub](https://github.com/clgustafsson/syzygy-tablebase) | [crates.io](https://crates.io/crates/syzygy-tablebase)
+
 A Rust library that reads [Syzygy](https://syzygy-tables.info/) endgame tablebases (`.rtbw` and `.rtbz` files). It has no dependencies.
 
 Given a chess position, it tells you:
